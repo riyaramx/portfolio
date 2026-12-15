@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Product Marketing Manager</title>
+  <style>
+    :root { --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff; --border: #30363d; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); max-width: 850px; margin: 0 auto; padding: 40px 20px; line-height: 1.6; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 32px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    .tag { display: inline-block; background: #1f2937; color: var(--accent); padding: 4px 10px; border-radius: 6px; font-size: 0.85rem; font-family: monospace; margin-right: 6px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 24px; margin-bottom: 20px; }
+    .card h3 { margin-top: 0; color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+    .metric { background: var(--bg); padding: 12px; border-radius: 8px; border: 1px solid var(--border); }
+    .metric strong { display: block; font-size: 1.2rem; color: #3fb950; }
+    a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p style="color: var(--muted);">Product Marketing Manager · B2B SaaS · Positioning, Launches & AI Workflows</p>
+    <div>
+      <span class="tag">Positioning</span>
+      <span class="tag">0→1 Launches</span>
+      <span class="tag">Competitive Battlecards</span>
+      <span class="tag">Clay + Claude</span>
+    </div>
+  </header>
+
+  <h2>Featured GTM Case Studies</h2>
+
+  <div class="card">
+    <h3>01. Enterprise Repositioning & Website Overhaul</h3>
+    <p><strong>Problem:</strong> High-intent enterprise leads bounced because messaging focused on technical features rather than ROI.</p>
+    <p><strong>Execution:</strong> Interviewed 15 closed-won customers, built a 3-pillar messaging matrix, and rewrote core product pages.</p>
+    <div class="grid">
+      <div class="metric"><strong>+34%</strong> Demo Conversion Rate</div>
+      <div class="metric"><strong>2.1x</strong> Enterprise Pipeline</div>
+      <div class="metric"><strong>3 Weeks</strong> Research to Ship</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>02. Automated Competitive Intelligence Engine</h3>
+    <p><strong>Problem:</strong> Sales reps lacked up-to-date objection handling against top 3 competitors during live calls.</p>
+    <p><strong>Architecture:</strong> Built a Clay + Claude workflow scraping competitor pricing/changelog updates into live Notion battlecards.</p>
+    <div class="grid">
+      <div class="metric"><strong>+18%</strong> Competitive Win Rate</div>
+      <div class="metric"><strong>4 hrs/wk</strong> PMM Time Saved</div>
+      <div class="metric"><strong>100%</strong> AE Battlecard Adoption</div>
+    </div>
+  </div>
+
+  <footer style="margin-top: 40px; color: var(--muted); font-size: 0.9rem;">
+    <a href="https://linkedin.com">LinkedIn</a> · <a href="mailto:you@example.com">Email</a>
+  </footer>
+</body>
+</html>
